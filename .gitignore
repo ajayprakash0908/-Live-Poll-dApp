@@ -11,4 +11,7 @@ dist/
 .idea/
 .vscode/
 .DS_Store
+import/
+stellar.exe
+*.exe
 Thumbs.db
