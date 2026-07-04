@@ -16,11 +16,22 @@ This project is a decentralized, real-time "Live Poll" voting application built 
 
 ---
 
-## 📷 Wallet Connect Selector Modal
+## 📷 Visual Gallery & Screenshots
 
-The application integrates `@creit.tech/stellar-wallets-kit` V2 configured for Testnet. It provides support for Freighter, xBull, and Albedo wallets via its built-in selection modal:
+### 1. Wallet Connect Selector Modal (Required)
+The application integrates `@creit.tech/stellar-wallets-kit` V2 configured for Testnet, providing support for Freighter, xBull, and Albedo wallets via its selection modal:
 
 ![Stellar Wallet Options Mockup](./wallet_options.png)
+
+### 2. Live Poll Results Dashboard
+A premium dark-themed interface showcasing current question tallies with responsive gradient percentage bars:
+
+![Live Poll Results Mockup](./dashboard_results.png)
+
+### 3. Active Transaction Progress Tracker
+A step-by-step interactive status board tracking execution phases in real-time (`Prepare` &rarr; `Sign` &rarr; `Submit` &rarr; `Confirm`):
+
+![Transaction Progress Tracker Mockup](./transaction_tracker.png)
 
 ---
 
