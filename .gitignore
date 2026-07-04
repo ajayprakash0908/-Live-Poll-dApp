@@ -1,0 +1,14 @@
+# Rust / Cargo
+contracts/poll/target/
+
+# Node / JS
+node_modules/
+dist/
+.env
+.env.local
+
+# IDEs & System files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
